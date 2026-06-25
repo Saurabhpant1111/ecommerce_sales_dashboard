@@ -55,5 +55,9 @@ The dashboard includes interactive slicers for dynamic filtering by Region, Cate
 * DAX Calculations
 * Data Visualization
 * Business Intelligence
+
+* ## Dashboard Preview
+
+![Dashboard](Dashboard_screenshot.png.png)
 * Dashboard Design
 * Storytelling with Data
