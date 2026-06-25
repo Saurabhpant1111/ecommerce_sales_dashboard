@@ -58,6 +58,6 @@ The dashboard includes interactive slicers for dynamic filtering by Region, Cate
 
 * ## Dashboard Preview
 
-![Dashboard](Dashboard_screenshot.png.png)
+![Dashboard](Dashboard_screenshot.png)
 * Dashboard Design
 * Storytelling with Data
